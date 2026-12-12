@@ -36,6 +36,6 @@ Lệnh này tạo `house_price_models.pkl`.
 ```bash
 streamlit run app.py
 ```
-Mở địa chỉ hiển thị trong Terminal, thường là http://localhost:8501.
+Mở địa chỉ hiển thị trong Terminal: http://localhost:8501.
 
 
