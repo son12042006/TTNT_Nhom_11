@@ -7,6 +7,11 @@
 ## 2. Cài đặt
 Mở Terminal/CMD tại thư mục dự án:
 
+*Kiểm tra phiên bản py
+```bash
+py -0
+```
+
 ```bash
 python -m venv .venv
 ```
