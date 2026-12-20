@@ -12,9 +12,9 @@ Mở Terminal/CMD tại thư mục dự án:
 py -0
 ```
 
-Cài môi trường (nếu có 2 môi trường thì thêm số phiên bản sau python)
+Cài môi trường (nếu có 2 môi trường thì thêm số phiên bản sau py)
 ```bash
-python -m venv .venv
+py -m venv .venv
 ```
 
 Windows:
